@@ -5,10 +5,11 @@ A static site for April 29, 2027 at Thornewood Castle (Lakewood, WA). Plain HTML
 ## Structure
 
 ```
-index.html        Page content/sections
-css/style.css      Dark black + purple theme
-js/script.js       Nav toggle, countdown, gallery lightbox, RSVP submit
-images/            Placeholder SVGs — swap these for real photos
+index.html               Page content/sections
+css/style.css             Dark black + purple theme
+js/script.js              Nav toggle, countdown, gallery lightbox, RSVP submit
+images/                   Placeholder SVGs — swap these for real photos
+google-apps-script/Code.gs  RSVP-to-Google-Sheets backend (see setup below)
 ```
 
 ## Preview locally
@@ -25,10 +26,15 @@ Then visit `http://localhost:5500`.
 
 1. **Photos** — replace the files in `images/` (`hero.svg`, `venue.svg`, `gallery-1.svg` through `gallery-6.svg`) with real photos. You can keep the same filenames but switch the extension (e.g. `hero.jpg`) — just update the `src`/`background-image` references in `index.html` and the inline style to match.
 2. **Ceremony/reception time** — currently listed as "TBD" in the Event Details section of `index.html`.
-3. **RSVP form (Formspree)**:
-   - Create a free account at [formspree.io](https://formspree.io)
-   - Create a new form, copy the form ID it gives you
-   - In `index.html`, find `action="https://formspree.io/f/YOUR_FORM_ID"` on the `<form id="rsvp-form">` element and replace `YOUR_FORM_ID` with your real ID
+3. **RSVP form (Google Sheets via Apps Script)**:
+   - Create a new Google Sheet (this is where RSVPs will land)
+   - In the Sheet, go to **Extensions → Apps Script**, delete any starter code, and paste in the contents of [`google-apps-script/Code.gs`](google-apps-script/Code.gs)
+   - Click **Deploy → New deployment**, select type **Web app**, set "Execute as" to **Me** and "Who has access" to **Anyone**, then **Deploy**
+   - Authorize the script when prompted (it needs permission to edit the Sheet)
+   - Copy the **Web app URL** it gives you
+   - In `js/script.js`, find `var SCRIPT_URL = 'YOUR_APPS_SCRIPT_WEB_APP_URL';` near the RSVP form logic and paste your URL in
+   - The script auto-creates a sheet tab called `RSVPs` with columns: Timestamp, Name, Email, Attending, Guests, Dietary Notes
+   - If you ever change the form's fields, update `Code.gs` to match (it reads `e.parameter.<field name>`)
 4. **Registry links** — in the Registry section of `index.html`, replace the "TBD" placeholders and "Link Coming Soon" buttons with real links once your registries are set up.
 5. **Hotel/accommodation info** — in the Travel & Accommodations section, replace the three placeholder hotel cards with real names, addresses, and room block codes.
 6. **RSVP deadline** — mentioned as "TBD" in the FAQ section; update once you've decided.
