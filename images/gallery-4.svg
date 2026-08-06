@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="g4" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#150c1f"/>
+      <stop offset="100%" stop-color="#552b7a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#g4)"/>
+  <g fill="#c9a6e6" opacity="0.3">
+    <circle cx="220" cy="250" r="10"/>
+    <circle cx="260" cy="220" r="6"/>
+    <circle cx="340" cy="230" r="8"/>
+    <circle cx="380" cy="270" r="5"/>
+    <circle cx="300" cy="300" r="14"/>
+    <circle cx="230" cy="350" r="7"/>
+    <circle cx="370" cy="350" r="9"/>
+  </g>
+  <text x="50%" y="92%" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#b79fd1" letter-spacing="3">PHOTO 4</text>
+</svg>

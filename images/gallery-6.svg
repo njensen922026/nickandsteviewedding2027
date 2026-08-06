@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="g6" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b0710"/>
+      <stop offset="100%" stop-color="#4a2570"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#g6)"/>
+  <rect x="200" y="200" width="200" height="200" fill="none" stroke="#c9a6e6" stroke-opacity="0.35" stroke-width="3" transform="rotate(45 300 300)"/>
+  <text x="50%" y="92%" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#b79fd1" letter-spacing="3">PHOTO 6</text>
+</svg>

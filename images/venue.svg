@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="venueGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#150c1f"/>
+      <stop offset="100%" stop-color="#341a4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#venueGrad)"/>
+  <g opacity="0.5" fill="none" stroke="#c9a6e6" stroke-width="3">
+    <rect x="180" y="420" width="840" height="300"/>
+    <rect x="240" y="480" width="90" height="240"/>
+    <rect x="870" y="480" width="90" height="240"/>
+    <polygon points="180,420 600,240 1020,420"/>
+    <circle cx="600" cy="200" r="26"/>
+  </g>
+  <text x="50%" y="88%" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#b79fd1" letter-spacing="4">THORNEWOOD CASTLE — PLACEHOLDER PHOTO</text>
+</svg>
