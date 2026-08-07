@@ -122,8 +122,21 @@ code { background: var(--surface-2); padding: 0.1em 0.4em; border-radius: 4px; f
   position: relative;
 }
 
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(11,7,16,0.55) 0%, rgba(11,7,16,0.35) 40%, rgba(11,7,16,0.65) 100%);
+  pointer-events: none;
+}
+
 .hero-overlay {
-  background: rgba(11, 7, 16, 0.35);
+  position: relative;
+  z-index: 1;
+  background: rgba(11, 7, 16, 0.55);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(201, 166, 230, 0.15);
   padding: 3rem 1.5rem;
   border-radius: 8px;
   max-width: 700px;
@@ -135,6 +148,7 @@ code { background: var(--surface-2); padding: 0.1em 0.4em; border-radius: 4px; f
   font-size: 0.8rem;
   color: var(--purple-light);
   margin-bottom: 0.75rem;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.6);
 }
 
 .eyebrow.center { text-align: center; }
@@ -147,10 +161,11 @@ code { background: var(--surface-2); padding: 0.1em 0.4em; border-radius: 4px; f
 }
 
 .hero-date {
-  color: var(--text-muted);
+  color: var(--text);
   margin: 1rem 0 2rem;
   font-size: 1.05rem;
   letter-spacing: 1px;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.6);
 }
 
 .countdown {
@@ -172,13 +187,15 @@ code { background: var(--surface-2); padding: 0.1em 0.4em; border-radius: 4px; f
   font-size: 2.2rem;
   font-weight: 700;
   color: var(--purple-light);
+  text-shadow: 0 2px 12px rgba(0,0,0,0.6);
 }
 
 .countdown-item small {
   font-size: 0.7rem;
   letter-spacing: 2px;
   text-transform: uppercase;
-  color: var(--text-muted);
+  color: var(--text);
+  text-shadow: 0 2px 12px rgba(0,0,0,0.6);
 }
 
 /* ===== Buttons ===== */
