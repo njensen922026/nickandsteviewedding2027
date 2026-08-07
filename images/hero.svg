@@ -16,6 +16,5 @@
     <circle cx="800" cy="450" r="260"/>
     <circle cx="800" cy="450" r="330"/>
   </g>
-  <text x="50%" y="46%" text-anchor="middle" font-family="Georgia, 'Playfair Display', serif" font-size="120" fill="#e9dcf5" letter-spacing="8">N &amp; S</text>
-  <text x="50%" y="56%" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#b79fd1" letter-spacing="6">PLACEHOLDER HERO PHOTO</text>
+  <text x="50%" y="97%" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#b79fd1" fill-opacity="0.6" letter-spacing="4">PLACEHOLDER HERO PHOTO — REPLACE ME</text>
 </svg>
